@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio2_IC_6932084.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Image  Source="ejemplo_uno.png" 
+        WidthRequest="150" 
+        HeightRequest="150" 
+        HorizontalOptions="Center">
+            
+        </Image>
+        <Label Text="ingrese los valores de A y B:" FontSize="20" />
+
+        <Entry x:Name="entryA" Placeholder="A" Keyboard="Numeric" />
+        <Entry x:Name="entryB" Placeholder="B" Keyboard="Numeric" />
+
+        <Button Text="Calcular (A+B)^2 / 2" Clicked="Button_Clicked" />
+
+        <Label x:Name="resultadoLabel" FontSize="18" TextColor="Blue" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
